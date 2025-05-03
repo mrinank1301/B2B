@@ -10,7 +10,7 @@ const Sidebar = () => {
     <div className="w-60 bg-white border-r h-screen flex flex-col">
       <div className="p-4 border-b">
         <Link to="/" className="flex items-center">
-          <div className="text-blue-700 text-xl font-bold flex items-center">
+          <div className="text-[#1B2ACB] text-xl font-bold flex items-center">
             <svg
               className="w-6 h-6 mr-2"
               viewBox="0 0 24 24"
@@ -42,7 +42,7 @@ const Sidebar = () => {
             to="/"
             className={cn(
               "flex items-center gap-3 px-3 py-3 rounded-md text-gray-700 hover:bg-gray-100 transition-colors",
-              location.pathname === "/" && "bg-blue-50 text-blue-700"
+              location.pathname === "/" && "bg-[#1B2ACB]/10 text-[#1B2ACB] font-medium"
             )}
           >
             <Home size={20} />
@@ -52,7 +52,7 @@ const Sidebar = () => {
             to="/users"
             className={cn(
               "flex items-center gap-3 px-3 py-3 rounded-md text-gray-700 hover:bg-gray-100 transition-colors",
-              location.pathname === "/users" && "bg-blue-50 text-blue-700 font-medium"
+              location.pathname === "/users" && "bg-[#1B2ACB]/10 text-[#1B2ACB] font-medium"
             )}
           >
             <Users size={20} />
