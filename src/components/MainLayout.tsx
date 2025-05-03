@@ -21,7 +21,7 @@ const MainLayout = ({ children }: MainLayoutProps) => {
       <Sidebar />
       <div className="flex-1 flex flex-col overflow-auto">
         {/* Header */}
-        <header className="h-16 border-b bg-white flex items-center justify-end px-6">
+        <header className="h-16 border-b bg-white flex items-center justify-end px-6 shadow-sm">
           <UserAvatar
             name="Venkatesh Yadav"
             email="venkatesh@example.com"
