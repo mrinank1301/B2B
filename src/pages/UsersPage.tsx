@@ -110,57 +110,63 @@ const UsersPage = () => {
           <div className="w-[287px]">
             <label className="block text-sm font-medium text-gray-700 mb-1">Date</label>
             <div className="relative h-[50px]">
-              <SelectTrigger 
-                className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
-                style={{ borderColor: "#e5e7eb" }}
-              >
-                <div className="flex items-center">
-                  <CalendarIcon className="h-4 w-4 mr-2 text-gray-500" />
-                  <SelectValue placeholder="Select date" />
-                </div>
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="today">Today</SelectItem>
-                <SelectItem value="yesterday">Yesterday</SelectItem>
-                <SelectItem value="thisWeek">This Week</SelectItem>
-                <SelectItem value="lastWeek">Last Week</SelectItem>
-                <SelectItem value="thisMonth">This Month</SelectItem>
-              </SelectContent>
+              <Select value={selectedDate} onValueChange={setSelectedDate}>
+                <SelectTrigger 
+                  className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
+                  style={{ borderColor: "#e5e7eb" }}
+                >
+                  <div className="flex items-center">
+                    <CalendarIcon className="h-4 w-4 mr-2 text-gray-500" />
+                    <SelectValue placeholder="Select date" />
+                  </div>
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="today">Today</SelectItem>
+                  <SelectItem value="yesterday">Yesterday</SelectItem>
+                  <SelectItem value="thisWeek">This Week</SelectItem>
+                  <SelectItem value="lastWeek">Last Week</SelectItem>
+                  <SelectItem value="thisMonth">This Month</SelectItem>
+                </SelectContent>
+              </Select>
             </div>
           </div>
           
           <div className="w-[287px]">
             <label className="block text-sm font-medium text-gray-700 mb-1">Role</label>
             <div className="relative h-[50px]">
-              <SelectTrigger 
-                className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
-                style={{ borderColor: "#e5e7eb" }}
-              >
-                <SelectValue placeholder="Select a role" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="java">Java Dev</SelectItem>
-                <SelectItem value="frontend">Front-end Dev</SelectItem>
-                <SelectItem value="fullstack">Full-stack Dev</SelectItem>
-                <SelectItem value="designer">UX/UI Designer</SelectItem>
-              </SelectContent>
+              <Select value={selectedRole} onValueChange={setSelectedRole}>
+                <SelectTrigger 
+                  className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
+                  style={{ borderColor: "#e5e7eb" }}
+                >
+                  <SelectValue placeholder="Select a role" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="java">Java Dev</SelectItem>
+                  <SelectItem value="frontend">Front-end Dev</SelectItem>
+                  <SelectItem value="fullstack">Full-stack Dev</SelectItem>
+                  <SelectItem value="designer">UX/UI Designer</SelectItem>
+                </SelectContent>
+              </Select>
             </div>
           </div>
           
           <div className="w-[287px]">
             <label className="block text-sm font-medium text-gray-700 mb-1">Status</label>
             <div className="relative h-[50px]">
-              <SelectTrigger 
-                className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
-                style={{ borderColor: "#e5e7eb" }}
-              >
-                <SelectValue placeholder="Select Status" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="passed">Passed</SelectItem>
-                <SelectItem value="pending">Pending</SelectItem>
-                <SelectItem value="failed">Failed</SelectItem>
-              </SelectContent>
+              <Select value={selectedStatus} onValueChange={setSelectedStatus}>
+                <SelectTrigger 
+                  className="w-full h-full border rounded-md px-4 bg-white flex items-center text-left" 
+                  style={{ borderColor: "#e5e7eb" }}
+                >
+                  <SelectValue placeholder="Select Status" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="passed">Passed</SelectItem>
+                  <SelectItem value="pending">Pending</SelectItem>
+                  <SelectItem value="failed">Failed</SelectItem>
+                </SelectContent>
+              </Select>
             </div>
           </div>
         </div>
