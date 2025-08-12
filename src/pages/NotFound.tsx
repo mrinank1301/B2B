@@ -22,7 +22,7 @@ const NotFound = () => {
           The page you are looking for doesn't exist or has been moved.
         </p>
         <Button asChild className="bg-blue-700 hover:bg-blue-800">
-          <Link to="/">Go back home</Link>
+          <Link to="/dashboard">Go back home</Link>
         </Button>
       </div>
     </div>

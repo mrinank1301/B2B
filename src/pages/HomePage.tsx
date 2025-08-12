@@ -19,12 +19,11 @@ const HomePage = () => {
 
   return (
     <div className="p-8 max-w-5xl mx-auto">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-900">Welcome {userName}!</h1>
-        <h2 className="text-xl text-gray-600 mt-1">Generate Interview Link</h2>
+      <div className="mb-8 ml-56">
+        <img src="/bar.svg" alt="" />
       </div>
 
-      <div className="space-y-8">
+      <div className="space-y-8 border border-solid border-gray-200 shadow-md rounded-md p-8 bg-white">
         <div>
           <h3 className="text-lg font-medium mb-3">Upload file</h3>
           <FileUpload onFileSelected={handleFileSelected} />

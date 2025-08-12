@@ -26,7 +26,7 @@ const UserAvatar = ({ name, email, avatarUrl }: UserAvatarProps) => {
     .slice(0, 2);
 
   const handleLogout = () => {
-    navigate("/login");
+    navigate("/");
   };
 
   return (

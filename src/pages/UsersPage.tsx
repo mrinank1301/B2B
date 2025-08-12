@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
+import { ArrowUpRight } from "lucide-react";
 import {
   Table,
   TableBody,
@@ -20,6 +21,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
+import { useNavigate } from "react-router-dom";
 
 const mockData = [
   {
@@ -98,6 +100,8 @@ const UsersPage = () => {
     return `${day < 10 ? '0' + day : day} ${month}`;
   };
 
+  const Navigate=useNavigate()
+
   return (
     <div className="p-8 max-w-7xl mx-auto">
       <div className="mb-8">
@@ -117,10 +121,10 @@ const UsersPage = () => {
                 >
                   <div className="flex items-center">
                     <CalendarIcon className="h-4 w-4 mr-2 text-gray-500" />
-                    <SelectValue placeholder="Select date" />
+                    <SelectValue placeholder="Select date"/>
                   </div>
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent >
                   <SelectItem value="today">Today</SelectItem>
                   <SelectItem value="yesterday">Yesterday</SelectItem>
                   <SelectItem value="thisWeek">This Week</SelectItem>
@@ -173,7 +177,7 @@ const UsersPage = () => {
         
         <div>
           <Button 
-            className="w-[161px] h-[50px] text-base font-medium"
+            className="w-[290px] h-[50px] text-base font-medium"
             style={{ backgroundColor: "#1B2ACB" }}
           >
             Apply
@@ -214,8 +218,8 @@ const UsersPage = () => {
                     </Badge>
                   </TableCell>
                   <TableCell>
-                    <Button variant="ghost" size="sm" className="p-0">
-                      <ArrowRight size={18} />
+                    <Button variant="ghost" size="sm" className="p-0" onClick={()=>Navigate("/interview/analysis")}>
+                      <ArrowUpRight className="scale-125" />
                     </Button>
                   </TableCell>
                 </TableRow>

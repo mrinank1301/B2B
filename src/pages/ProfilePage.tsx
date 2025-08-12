@@ -7,8 +7,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 
 const ProfilePage = () => {
-  const [name, setName] = useState("Venkatesh Yadav");
-  const [email, setEmail] = useState("venkatesh@example.com");
+  const [name, setName] = useState("Ganesh Palli");
+  const [email, setEmail] = useState("ganeshpalli@example.com");
   const [company, setCompany] = useState("Tech Solutions Inc.");
   const [position, setPosition] = useState("HR Manager");
   const [bio, setBio] = useState("Experienced HR professional with 5+ years in tech recruitment.");

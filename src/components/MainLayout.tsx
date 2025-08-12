@@ -15,17 +15,23 @@ const MainLayout = ({ children }: MainLayoutProps) => {
   if (isLoginPage) {
     return <Outlet />;
   }
-
+const userName= "Ganesh Palli"
   return (
     <div className="flex h-screen bg-gray-50">
       <Sidebar />
       <div className="flex-1 flex flex-col overflow-auto">
         {/* Header */}
-        <header className="h-16 border-b bg-white flex items-center justify-end px-6 shadow-sm">
+        <header className="h-24 border-b bg-white flex items-center justify-between px-6 shadow-sm">
+        <div className="ml-32">
+        <h1 className="text-xl font-bold text-gray-900">Welcome {userName}!</h1>
+        <h2 className=" text-gray-600 mt-1">Generate Interview Link</h2>
+      </div>
+      <div className="mr-16">
           <UserAvatar
-            name="Venkatesh Yadav"
-            email="venkatesh@example.com"
+            name="Ganesh palli"
+            email="Ganesh@example.com"
           />
+         </div> 
         </header>
         
         {/* Main content */}

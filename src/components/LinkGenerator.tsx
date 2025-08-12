@@ -30,7 +30,7 @@ const LinkGenerator = ({ jobDescription, aiInstructions }: LinkGeneratorProps) =
     // Simulate API call for link generation
     setTimeout(() => {
       const randomString = Math.random().toString(36).substring(2, 10);
-      setGeneratedLink(`https://jobspringhiringxyz.org/interview/${randomString}`);
+      setGeneratedLink(`http://localhost:8080/interview/${randomString}`);
       setIsGenerating(false);
       toast.success("Interview link generated successfully");
     }, 1500);
